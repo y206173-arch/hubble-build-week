@@ -1,0 +1,606 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E82278A3726C4D4E73A9B24 /* desktop-fixture.json in Resources */ = {isa = PBXBuildFile; fileRef = 8E4E96522E8A9E45A85C7C7B /* desktop-fixture.json */; };
+		1148675C3DF658CC11F02092 /* hubble_world_v1_desktop in Resources */ = {isa = PBXBuildFile; fileRef = D782F304356850DCA1A6FED6 /* hubble_world_v1_desktop */; };
+		169C34236B4C3706D7F269E3 /* DesktopAgentInterestSignal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EC197A650DC01AFB4F8DF75 /* DesktopAgentInterestSignal.swift */; };
+		16E5CB3F9DCDD4E63225FA2C /* PetBirthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4886CD8E78219CF6A1B01B3 /* PetBirthView.swift */; };
+		18DD60365554A270E5026BDF /* HubbleDesktopApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 354D5C0AE3E72679A9EAEBD8 /* HubbleDesktopApp.swift */; };
+		21A8CDDF460F403C71891DDD /* DesktopFixture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49175ADBCD7DD59E54EA51E5 /* DesktopFixture.swift */; };
+		349CBDED6EEFC0827AC5CFD0 /* RootStageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBFC0DE1E5B53020C0E91360 /* RootStageView.swift */; };
+		35ABB8C68A1FF7CDDCCA6AEB /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B83D02CACA63E2FADC68F28D /* SharedComponents.swift */; };
+		3F34D81D59C1C8210CE3866B /* DesktopShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 326FC50B94E58F1123205A13 /* DesktopShellView.swift */; };
+		49517C8216E6B54816A83F2E /* DesktopRoomSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 479896039AF71D2E4A9A7C0A /* DesktopRoomSchemeHandler.swift */; };
+		4A0A6288807A3F6B3D690574 /* HubbleTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25877FB04ED0A949BC992D33 /* HubbleTheme.swift */; };
+		4DE8270659481973D5C03B37 /* DesktopAgentInterestRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40B14727BF0F7CEDA0BE241C /* DesktopAgentInterestRepository.swift */; };
+		4E4F54A85E59D6BA7E2420DA /* DesktopShellTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7824D48ED37F6FD8460CDCF6 /* DesktopShellTests.swift */; };
+		583CE8940B67B2C1F0275190 /* DesktopWorldSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B1362387F12EC908A4A472A /* DesktopWorldSceneView.swift */; };
+		5EAE10CF4FABB88BA5380F75 /* PlazaConnectionScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = E405D9D48891F3CF38A68F53 /* PlazaConnectionScene.swift */; };
+		656D5B2887FC713529783BB4 /* DesktopAgentInterestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B379F9B8AD02486BB1AF3A01 /* DesktopAgentInterestTests.swift */; };
+		687B6E2C2CD476DD09D61690 /* DesktopWorldDirection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ACC8542D225AC453975DFA5 /* DesktopWorldDirection.swift */; };
+		698B1ABD097DEEA86868A2CD /* DesktopSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88CE9AE446C4944A394C19F7 /* DesktopSessionStore.swift */; };
+		6E80677684244E73FA4783AE /* DesktopConnectionJourney.swift in Sources */ = {isa = PBXBuildFile; fileRef = 028E2BE1C9B669190CA9BCC9 /* DesktopConnectionJourney.swift */; };
+		78EABB5ABE3CFF84A5873116 /* DesktopPetPassportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAC6B258B13BDB117852B3E6 /* DesktopPetPassportTests.swift */; };
+		7ED812B0A2D9812DBE17230A /* SceneRendererView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31CF48A5CC1F67B0528EC1C /* SceneRendererView.swift */; };
+		986A3293D5B1C0C4CBD02D23 /* DesktopMissionLoop.swift in Sources */ = {isa = PBXBuildFile; fileRef = A895B0E031D7253C531EACF2 /* DesktopMissionLoop.swift */; };
+		9F010E69611A1BB4CA2BA5F9 /* RootRailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 447D2DEF82E4F8185408EA5C /* RootRailView.swift */; };
+		9F65E5486EBCF9C880B03FF4 /* hubble_room_v0_desktop in Resources */ = {isa = PBXBuildFile; fileRef = 2A29942C2779275740224ACA /* hubble_room_v0_desktop */; };
+		A3BD9205F4F75936CA9AE8CD /* DesktopRoomBeat.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE435C303C83F09BA7175DBF /* DesktopRoomBeat.swift */; };
+		B1D3F6A64C55CAC084FFFA3A /* DesktopMissionLoopRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69206FBA89581A53F92BA6D3 /* DesktopMissionLoopRepository.swift */; };
+		B2BD2D487478B8E0405C7285 /* DesktopRoot.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF069CB7B3FDB8E7643C18F7 /* DesktopRoot.swift */; };
+		B3F76ADA9690163E51309E43 /* NightBazaarArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = B64FE575AFBFB69A3F35FD24 /* NightBazaarArtwork.swift */; };
+		B6E68A86CC3452C39748245B /* DesktopPetPassport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81F50F0147AFB1FB5B9E5A2 /* DesktopPetPassport.swift */; };
+		C3FE26878F600CAA3B7467A3 /* SceneRendererController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7085AFAC939FFD14E3D3D624 /* SceneRendererController.swift */; };
+		CAED01A78291F2A2B6D6EC19 /* scene-home.png in Resources */ = {isa = PBXBuildFile; fileRef = E3524212E907EE0F20B53901 /* scene-home.png */; };
+		E2ED56223BB900DA357E4437 /* RecordsCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 063DAE6D0C9E1A1422264A5F /* RecordsCenterView.swift */; };
+		E92A33F38907BBF6F9E2D3B4 /* KebiAtlasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D3ED7859521F13753B54D9 /* KebiAtlasView.swift */; };
+		F34A6F044FB9F57E5A4FBF97 /* ContextInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 752E9CF15519965D87EECF0F /* ContextInspectorView.swift */; };
+		F3C4B414BC69403509481BEC /* FixtureStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EBFC0C61620EB3204B5511D /* FixtureStore.swift */; };
+		F72EDA08479387636D91B141 /* RendererLifecycleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27C969A957C7A626F20637BC /* RendererLifecycleStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		857FA80ABDB85C7836E79AA8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E4B75E6D71915F8D1AA33483 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5F033C4747887FDE7CF85765;
+			remoteInfo = HubbleDesktop;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		028E2BE1C9B669190CA9BCC9 /* DesktopConnectionJourney.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopConnectionJourney.swift; sourceTree = "<group>"; };
+		063DAE6D0C9E1A1422264A5F /* RecordsCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsCenterView.swift; sourceTree = "<group>"; };
+		0EC197A650DC01AFB4F8DF75 /* DesktopAgentInterestSignal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopAgentInterestSignal.swift; sourceTree = "<group>"; };
+		1B1362387F12EC908A4A472A /* DesktopWorldSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopWorldSceneView.swift; sourceTree = "<group>"; };
+		25877FB04ED0A949BC992D33 /* HubbleTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HubbleTheme.swift; sourceTree = "<group>"; };
+		27C969A957C7A626F20637BC /* RendererLifecycleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RendererLifecycleStore.swift; sourceTree = "<group>"; };
+		2A29942C2779275740224ACA /* hubble_room_v0_desktop */ = {isa = PBXFileReference; lastKnownFileType = folder; name = hubble_room_v0_desktop; path = Resources/hubble_room_v0_desktop; sourceTree = SOURCE_ROOT; };
+		326FC50B94E58F1123205A13 /* DesktopShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopShellView.swift; sourceTree = "<group>"; };
+		354D5C0AE3E72679A9EAEBD8 /* HubbleDesktopApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HubbleDesktopApp.swift; sourceTree = "<group>"; };
+		38D3ED7859521F13753B54D9 /* KebiAtlasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KebiAtlasView.swift; sourceTree = "<group>"; };
+		40B14727BF0F7CEDA0BE241C /* DesktopAgentInterestRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopAgentInterestRepository.swift; sourceTree = "<group>"; };
+		447D2DEF82E4F8185408EA5C /* RootRailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootRailView.swift; sourceTree = "<group>"; };
+		479896039AF71D2E4A9A7C0A /* DesktopRoomSchemeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopRoomSchemeHandler.swift; sourceTree = "<group>"; };
+		49175ADBCD7DD59E54EA51E5 /* DesktopFixture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopFixture.swift; sourceTree = "<group>"; };
+		4EBFC0C61620EB3204B5511D /* FixtureStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureStore.swift; sourceTree = "<group>"; };
+		5D0C587F10E3A5B067D68AEC /* HubbleDesktop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HubbleDesktop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		69206FBA89581A53F92BA6D3 /* DesktopMissionLoopRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopMissionLoopRepository.swift; sourceTree = "<group>"; };
+		6ACC8542D225AC453975DFA5 /* DesktopWorldDirection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopWorldDirection.swift; sourceTree = "<group>"; };
+		7085AFAC939FFD14E3D3D624 /* SceneRendererController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneRendererController.swift; sourceTree = "<group>"; };
+		752E9CF15519965D87EECF0F /* ContextInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextInspectorView.swift; sourceTree = "<group>"; };
+		7824D48ED37F6FD8460CDCF6 /* DesktopShellTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopShellTests.swift; sourceTree = "<group>"; };
+		88CE9AE446C4944A394C19F7 /* DesktopSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopSessionStore.swift; sourceTree = "<group>"; };
+		8E4E96522E8A9E45A85C7C7B /* desktop-fixture.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "desktop-fixture.json"; sourceTree = "<group>"; };
+		A81F50F0147AFB1FB5B9E5A2 /* DesktopPetPassport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopPetPassport.swift; sourceTree = "<group>"; };
+		A895B0E031D7253C531EACF2 /* DesktopMissionLoop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopMissionLoop.swift; sourceTree = "<group>"; };
+		AAC6B258B13BDB117852B3E6 /* DesktopPetPassportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopPetPassportTests.swift; sourceTree = "<group>"; };
+		B379F9B8AD02486BB1AF3A01 /* DesktopAgentInterestTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopAgentInterestTests.swift; sourceTree = "<group>"; };
+		B64FE575AFBFB69A3F35FD24 /* NightBazaarArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightBazaarArtwork.swift; sourceTree = "<group>"; };
+		B83D02CACA63E2FADC68F28D /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		C31CF48A5CC1F67B0528EC1C /* SceneRendererView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneRendererView.swift; sourceTree = "<group>"; };
+		CF069CB7B3FDB8E7643C18F7 /* DesktopRoot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopRoot.swift; sourceTree = "<group>"; };
+		D4886CD8E78219CF6A1B01B3 /* PetBirthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetBirthView.swift; sourceTree = "<group>"; };
+		D782F304356850DCA1A6FED6 /* hubble_world_v1_desktop */ = {isa = PBXFileReference; lastKnownFileType = folder; name = hubble_world_v1_desktop; path = Resources/hubble_world_v1_desktop; sourceTree = SOURCE_ROOT; };
+		DE435C303C83F09BA7175DBF /* DesktopRoomBeat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopRoomBeat.swift; sourceTree = "<group>"; };
+		E3524212E907EE0F20B53901 /* scene-home.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "scene-home.png"; sourceTree = "<group>"; };
+		E405D9D48891F3CF38A68F53 /* PlazaConnectionScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlazaConnectionScene.swift; sourceTree = "<group>"; };
+		ED1AE2AA2A462104466A210D /* HubbleDesktopTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HubbleDesktopTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FBFC0DE1E5B53020C0E91360 /* RootStageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootStageView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		09FC74F007153EE40C3A69D6 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				5B55DDC7BC9C80A347548AFB /* App */,
+				D8CB98F69511102DFEF4E608 /* Models */,
+				132138E7E1225CCDD3C33DD2 /* Rendering */,
+				CE4FEE8E0D8807C3BE486631 /* Scenes */,
+				F58CEE569913730B0530CAF0 /* Stores */,
+				982AE3B588ED807C256C70DF /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		0F95D7EAF33C03F0FD90C417 = {
+			isa = PBXGroup;
+			children = (
+				654650E6141E1DD325C6C3A3 /* Resources */,
+				09FC74F007153EE40C3A69D6 /* Sources */,
+				1CB4A3795A877E3D100C4C33 /* Tests */,
+				B4C565B6CAA9E93FA06DA636 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		132138E7E1225CCDD3C33DD2 /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				479896039AF71D2E4A9A7C0A /* DesktopRoomSchemeHandler.swift */,
+				7085AFAC939FFD14E3D3D624 /* SceneRendererController.swift */,
+				C31CF48A5CC1F67B0528EC1C /* SceneRendererView.swift */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		1CB4A3795A877E3D100C4C33 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				B379F9B8AD02486BB1AF3A01 /* DesktopAgentInterestTests.swift */,
+				AAC6B258B13BDB117852B3E6 /* DesktopPetPassportTests.swift */,
+				7824D48ED37F6FD8460CDCF6 /* DesktopShellTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		5B55DDC7BC9C80A347548AFB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				354D5C0AE3E72679A9EAEBD8 /* HubbleDesktopApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		654650E6141E1DD325C6C3A3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8E4E96522E8A9E45A85C7C7B /* desktop-fixture.json */,
+				2A29942C2779275740224ACA /* hubble_room_v0_desktop */,
+				D782F304356850DCA1A6FED6 /* hubble_world_v1_desktop */,
+				E3524212E907EE0F20B53901 /* scene-home.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		982AE3B588ED807C256C70DF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				752E9CF15519965D87EECF0F /* ContextInspectorView.swift */,
+				326FC50B94E58F1123205A13 /* DesktopShellView.swift */,
+				25877FB04ED0A949BC992D33 /* HubbleTheme.swift */,
+				D4886CD8E78219CF6A1B01B3 /* PetBirthView.swift */,
+				E405D9D48891F3CF38A68F53 /* PlazaConnectionScene.swift */,
+				063DAE6D0C9E1A1422264A5F /* RecordsCenterView.swift */,
+				447D2DEF82E4F8185408EA5C /* RootRailView.swift */,
+				FBFC0DE1E5B53020C0E91360 /* RootStageView.swift */,
+				B83D02CACA63E2FADC68F28D /* SharedComponents.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B4C565B6CAA9E93FA06DA636 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5D0C587F10E3A5B067D68AEC /* HubbleDesktop.app */,
+				ED1AE2AA2A462104466A210D /* HubbleDesktopTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CE4FEE8E0D8807C3BE486631 /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				1B1362387F12EC908A4A472A /* DesktopWorldSceneView.swift */,
+				38D3ED7859521F13753B54D9 /* KebiAtlasView.swift */,
+				B64FE575AFBFB69A3F35FD24 /* NightBazaarArtwork.swift */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		D8CB98F69511102DFEF4E608 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0EC197A650DC01AFB4F8DF75 /* DesktopAgentInterestSignal.swift */,
+				028E2BE1C9B669190CA9BCC9 /* DesktopConnectionJourney.swift */,
+				49175ADBCD7DD59E54EA51E5 /* DesktopFixture.swift */,
+				A895B0E031D7253C531EACF2 /* DesktopMissionLoop.swift */,
+				A81F50F0147AFB1FB5B9E5A2 /* DesktopPetPassport.swift */,
+				DE435C303C83F09BA7175DBF /* DesktopRoomBeat.swift */,
+				CF069CB7B3FDB8E7643C18F7 /* DesktopRoot.swift */,
+				6ACC8542D225AC453975DFA5 /* DesktopWorldDirection.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F58CEE569913730B0530CAF0 /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				40B14727BF0F7CEDA0BE241C /* DesktopAgentInterestRepository.swift */,
+				69206FBA89581A53F92BA6D3 /* DesktopMissionLoopRepository.swift */,
+				88CE9AE446C4944A394C19F7 /* DesktopSessionStore.swift */,
+				4EBFC0C61620EB3204B5511D /* FixtureStore.swift */,
+				27C969A957C7A626F20637BC /* RendererLifecycleStore.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2504B873B17D41325319E49F /* HubbleDesktopTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E23E12A2C57DB3B70FD047EB /* Build configuration list for PBXNativeTarget "HubbleDesktopTests" */;
+			buildPhases = (
+				C0AC43B710EC570C02D70D70 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DFFE8274F40FA3A5A2B274C7 /* PBXTargetDependency */,
+			);
+			name = HubbleDesktopTests;
+			packageProductDependencies = (
+			);
+			productName = HubbleDesktopTests;
+			productReference = ED1AE2AA2A462104466A210D /* HubbleDesktopTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5F033C4747887FDE7CF85765 /* HubbleDesktop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CAFF399D0801A6C32AE4FB3C /* Build configuration list for PBXNativeTarget "HubbleDesktop" */;
+			buildPhases = (
+				D6151E492E3D04644D3942D6 /* Sources */,
+				CFDB3ABFC12888D942339F80 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HubbleDesktop;
+			packageProductDependencies = (
+			);
+			productName = HubbleDesktop;
+			productReference = 5D0C587F10E3A5B067D68AEC /* HubbleDesktop.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E4B75E6D71915F8D1AA33483 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 816A64097A655025D8953F15 /* Build configuration list for PBXProject "HubbleDesktop" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0F95D7EAF33C03F0FD90C417;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B4C565B6CAA9E93FA06DA636 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5F033C4747887FDE7CF85765 /* HubbleDesktop */,
+				2504B873B17D41325319E49F /* HubbleDesktopTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CFDB3ABFC12888D942339F80 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E82278A3726C4D4E73A9B24 /* desktop-fixture.json in Resources */,
+				9F65E5486EBCF9C880B03FF4 /* hubble_room_v0_desktop in Resources */,
+				1148675C3DF658CC11F02092 /* hubble_world_v1_desktop in Resources */,
+				CAED01A78291F2A2B6D6EC19 /* scene-home.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C0AC43B710EC570C02D70D70 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				656D5B2887FC713529783BB4 /* DesktopAgentInterestTests.swift in Sources */,
+				78EABB5ABE3CFF84A5873116 /* DesktopPetPassportTests.swift in Sources */,
+				4E4F54A85E59D6BA7E2420DA /* DesktopShellTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6151E492E3D04644D3942D6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F34A6F044FB9F57E5A4FBF97 /* ContextInspectorView.swift in Sources */,
+				4DE8270659481973D5C03B37 /* DesktopAgentInterestRepository.swift in Sources */,
+				169C34236B4C3706D7F269E3 /* DesktopAgentInterestSignal.swift in Sources */,
+				6E80677684244E73FA4783AE /* DesktopConnectionJourney.swift in Sources */,
+				21A8CDDF460F403C71891DDD /* DesktopFixture.swift in Sources */,
+				986A3293D5B1C0C4CBD02D23 /* DesktopMissionLoop.swift in Sources */,
+				B1D3F6A64C55CAC084FFFA3A /* DesktopMissionLoopRepository.swift in Sources */,
+				B6E68A86CC3452C39748245B /* DesktopPetPassport.swift in Sources */,
+				A3BD9205F4F75936CA9AE8CD /* DesktopRoomBeat.swift in Sources */,
+				49517C8216E6B54816A83F2E /* DesktopRoomSchemeHandler.swift in Sources */,
+				B2BD2D487478B8E0405C7285 /* DesktopRoot.swift in Sources */,
+				698B1ABD097DEEA86868A2CD /* DesktopSessionStore.swift in Sources */,
+				3F34D81D59C1C8210CE3866B /* DesktopShellView.swift in Sources */,
+				687B6E2C2CD476DD09D61690 /* DesktopWorldDirection.swift in Sources */,
+				583CE8940B67B2C1F0275190 /* DesktopWorldSceneView.swift in Sources */,
+				F3C4B414BC69403509481BEC /* FixtureStore.swift in Sources */,
+				18DD60365554A270E5026BDF /* HubbleDesktopApp.swift in Sources */,
+				4A0A6288807A3F6B3D690574 /* HubbleTheme.swift in Sources */,
+				E92A33F38907BBF6F9E2D3B4 /* KebiAtlasView.swift in Sources */,
+				B3F76ADA9690163E51309E43 /* NightBazaarArtwork.swift in Sources */,
+				16E5CB3F9DCDD4E63225FA2C /* PetBirthView.swift in Sources */,
+				5EAE10CF4FABB88BA5380F75 /* PlazaConnectionScene.swift in Sources */,
+				E2ED56223BB900DA357E4437 /* RecordsCenterView.swift in Sources */,
+				F72EDA08479387636D91B141 /* RendererLifecycleStore.swift in Sources */,
+				9F010E69611A1BB4CA2BA5F9 /* RootRailView.swift in Sources */,
+				349CBDED6EEFC0827AC5CFD0 /* RootStageView.swift in Sources */,
+				C3FE26878F600CAA3B7467A3 /* SceneRendererController.swift in Sources */,
+				7ED812B0A2D9812DBE17230A /* SceneRendererView.swift in Sources */,
+				35ABB8C68A1FF7CDDCCA6AEB /* SharedComponents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DFFE8274F40FA3A5A2B274C7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5F033C4747887FDE7CF85765 /* HubbleDesktop */;
+			targetProxy = 857FA80ABDB85C7836E79AA8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		64839E1A696EBCFED92B8017 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.helloworld.hubble.desktop.tests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HubbleDesktop.app/Contents/MacOS/HubbleDesktop";
+			};
+			name = Release;
+		};
+		6AAC3B0C5CD1DD8D0B17C394 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.helloworld.hubble.desktop;
+				PRODUCT_NAME = HubbleDesktop;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8A8C89961AFE5E81FFE88DBF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.helloworld.hubble.desktop;
+				PRODUCT_NAME = HubbleDesktop;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8D6A119F3D9569283F3F579A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.helloworld.hubble.desktop.tests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HubbleDesktop.app/Contents/MacOS/HubbleDesktop";
+			};
+			name = Debug;
+		};
+		EAF2F61B855F18CC1ADD3A6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FE214F364C55BC475096B17B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		816A64097A655025D8953F15 /* Build configuration list for PBXProject "HubbleDesktop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EAF2F61B855F18CC1ADD3A6B /* Debug */,
+				FE214F364C55BC475096B17B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CAFF399D0801A6C32AE4FB3C /* Build configuration list for PBXNativeTarget "HubbleDesktop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6AAC3B0C5CD1DD8D0B17C394 /* Debug */,
+				8A8C89961AFE5E81FFE88DBF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E23E12A2C57DB3B70FD047EB /* Build configuration list for PBXNativeTarget "HubbleDesktopTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D6A119F3D9569283F3F579A /* Debug */,
+				64839E1A696EBCFED92B8017 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E4B75E6D71915F8D1AA33483 /* Project object */;
+}

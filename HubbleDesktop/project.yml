@@ -1,0 +1,84 @@
+name: HubbleDesktop
+configs:
+  Debug: debug
+  Release: release
+options:
+  bundleIdPrefix: com.helloworld
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+targets:
+  HubbleDesktop:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+      - path: Resources
+        excludes:
+          - "hubble_room_v0_desktop/**"
+          - "hubble_world_v1_desktop/**"
+          - "card_feed_v0/**"
+          - "compare_v0/**"
+          - "demo_buildweek_v1/**"
+          - "pixel_slice_v0/**"
+          - "pixel_street_v1/**"
+        buildPhase: resources
+      - path: Resources/hubble_room_v0_desktop
+        type: folder
+      - path: Resources/hubble_world_v1_desktop
+        type: folder
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Hubble
+        CFBundleName: HubbleDesktop
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "14.0"
+        NSHighResolutionCapable: true
+        NSHumanReadableCopyright: "Hubble local desktop shell"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.helloworld.hubble.desktop
+        PRODUCT_NAME: HubbleDesktop
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        GENERATE_INFOPLIST_FILE: "NO"
+        INFOPLIST_FILE: Info.plist
+        ENABLE_HARDENED_RUNTIME: "NO"
+        SWIFT_STRICT_CONCURRENCY: targeted
+        CODE_SIGN_IDENTITY: "-"
+
+  HubbleDesktopTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: HubbleDesktop
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.helloworld.hubble.desktop.tests
+        GENERATE_INFOPLIST_FILE: "YES"
+        SWIFT_VERSION: "5.0"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        CODE_SIGN_IDENTITY: "-"
+
+schemes:
+  HubbleDesktop:
+    build:
+      targets:
+        HubbleDesktop: all
+        HubbleDesktopTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: true
+      targets:
+        - HubbleDesktopTests
+    archive:
+      config: Release

@@ -1,0 +1,604 @@
+{
+  "anchors": [
+    "sofa",
+    "central_table",
+    "fridge",
+    "note_board",
+    "desk",
+    "bed",
+    "window"
+  ],
+  "asset_id": "friend_room_shell_v0",
+  "batching": {
+    "animated_meshes": 4,
+    "draw_calls_estimate": 44,
+    "hybrid_donor_meshes": 15,
+    "runtime_meshes": 44,
+    "runtime_triangles": 147029,
+    "source_control_triangles": 8944,
+    "source_objects": 161,
+    "static_batches": 25,
+    "strategy": "material_role_prop_shadow_static_join_v1"
+  },
+  "bounds": {
+    "max": [
+      7.45,
+      4.55,
+      6.85
+    ],
+    "min": [
+      -7.511,
+      -5.05,
+      -0.32
+    ]
+  },
+  "budget": {
+    "draw_calls": 70,
+    "glb_bytes": 29360128,
+    "gpu_texture_bytes": 100663296,
+    "triangles": 150000
+  },
+  "camera": {
+    "horizontal_mirror": true,
+    "location_xyz": [
+      -10.8,
+      15.8,
+      14.4
+    ],
+    "ortho_scale": 18.6,
+    "projection": "orthographic",
+    "render_size": [
+      1600,
+      1000
+    ],
+    "runtime_three": {
+      "authoring_x_to_runtime_x": -1,
+      "horizontal_mirror": true,
+      "look_xyz": [
+        0.0,
+        2.0,
+        -0.25
+      ],
+      "mirror_implementation": "canvas_scale_x",
+      "offset_xyz": [
+        10.8,
+        12.4,
+        16.05
+      ],
+      "vertical_half_extent": 7.3
+    },
+    "target_xyz": [
+      0.0,
+      -0.25,
+      2.0
+    ]
+  },
+  "draw_calls_estimate": 44,
+  "embedded_images": 36,
+  "external_uploads": 8,
+  "footprint": {
+    "aspect": 1.5851,
+    "bounds_xz": {
+      "max": [
+        7.45,
+        4.55
+      ],
+      "min": [
+        -7.45,
+        -4.85
+      ]
+    },
+    "depth": 9.4,
+    "polygon_xz": [
+      [
+        -7.45,
+        -4.85
+      ],
+      [
+        7.45,
+        -4.85
+      ],
+      [
+        7.45,
+        3.5
+      ],
+      [
+        2.0,
+        3.5
+      ],
+      [
+        2.0,
+        4.25
+      ],
+      [
+        -1.7,
+        4.25
+      ],
+      [
+        -1.7,
+        4.55
+      ],
+      [
+        -6.6,
+        4.55
+      ],
+      [
+        -7.45,
+        3.7
+      ]
+    ],
+    "width": 14.9
+  },
+  "glb_bytes": 12347096,
+  "gpu_texture_bytes_estimate": 30670848,
+  "hybrid_donors": [
+    {
+      "authored_uv_preserved": true,
+      "bounds": {
+        "max": [
+          4.05,
+          3.69,
+          1.5
+        ],
+        "min": [
+          -0.05,
+          -2.59,
+          0.0
+        ]
+      },
+      "budget": {
+        "materials": 2,
+        "texture_max_dimension": 512,
+        "triangles": 18000
+      },
+      "bytes": 1543112,
+      "donor_kind": "sofa",
+      "fit_mode": "measured-axis-envelope",
+      "fit_scale_xyz": [
+        0.923574,
+        0.996825,
+        1.119354
+      ],
+      "images": 3,
+      "materials": 1,
+      "max_image_dimension": 512,
+      "meshes": 1,
+      "prop_id": "sofa",
+      "rotation_degrees": -90.0,
+      "sha256": "7073d7544600ced8b00a73b2878004faff97f07ab005958127ecffbc7730775c",
+      "source_file": "crescent-sofa-runtime.glb",
+      "target_dimensions_xyz": [
+        4.1,
+        6.28,
+        1.5
+      ],
+      "triangles": 17999
+    },
+    {
+      "authored_uv_preserved": true,
+      "bounds": {
+        "max": [
+          -1.55,
+          -3.95,
+          6.85
+        ],
+        "min": [
+          -5.37,
+          -5.05,
+          0.0
+        ]
+      },
+      "budget": {
+        "materials": 2,
+        "texture_max_dimension": 512,
+        "triangles": 14000
+      },
+      "bytes": 1478696,
+      "donor_kind": "fireplace",
+      "fit_mode": "measured-axis-envelope",
+      "fit_scale_xyz": [
+        0.979487,
+        0.48146,
+        0.951736
+      ],
+      "images": 3,
+      "materials": 1,
+      "max_image_dimension": 512,
+      "meshes": 1,
+      "prop_id": "fireplace",
+      "rotation_degrees": 0.0,
+      "sha256": "c5934a64f7d4a856b658c64362652df59f701d99259418781fa6ce3362b8b831",
+      "source_file": "stone-fireplace-runtime.glb",
+      "target_dimensions_xyz": [
+        3.82,
+        1.1,
+        6.85
+      ],
+      "triangles": 13999
+    },
+    {
+      "authored_uv_preserved": true,
+      "bounds": {
+        "max": [
+          1.7,
+          1.46,
+          1.3
+        ],
+        "min": [
+          -0.26,
+          -0.5,
+          0.0
+        ]
+      },
+      "budget": {
+        "materials": 2,
+        "texture_max_dimension": 384,
+        "triangles": 12000
+      },
+      "bytes": 1055060,
+      "donor_kind": "central_table",
+      "fit_mode": "measured-axis-envelope",
+      "fit_scale_xyz": [
+        1.0,
+        1.001003,
+        1.041032
+      ],
+      "images": 3,
+      "materials": 1,
+      "max_image_dimension": 384,
+      "meshes": 1,
+      "prop_id": "central_table",
+      "rotation_degrees": 0.0,
+      "sha256": "d2b82aa29209c5e9847bb56f6b0d64acbc3badf0540dddb9a721db9e8b246571",
+      "source_file": "central-tea-table-runtime.glb",
+      "target_dimensions_xyz": [
+        1.96,
+        1.96,
+        1.3
+      ],
+      "triangles": 12000
+    },
+    {
+      "authored_uv_preserved": true,
+      "bounds": {
+        "max": [
+          1.57,
+          -3.82,
+          3.55
+        ],
+        "min": [
+          -1.25,
+          -4.78,
+          0.0
+        ]
+      },
+      "budget": {
+        "materials": 2,
+        "texture_max_dimension": 512,
+        "triangles": 18000
+      },
+      "bytes": 1753748,
+      "donor_kind": "kitchen",
+      "fit_mode": "measured-axis-envelope",
+      "fit_scale_xyz": [
+        1.0,
+        0.794399,
+        1.199471
+      ],
+      "images": 3,
+      "materials": 1,
+      "max_image_dimension": 512,
+      "meshes": 1,
+      "prop_id": "snack_bar",
+      "rotation_degrees": 180.0,
+      "sha256": "14f7358500541330cfeb3b05e5acc61281ea076a5e0505e3568ed7568f183403",
+      "source_file": "kitchen-fridge-unit-runtime.glb",
+      "target_dimensions_xyz": [
+        2.82,
+        0.96,
+        3.55
+      ],
+      "triangles": 18000
+    },
+    {
+      "authored_uv_preserved": true,
+      "bounds": {
+        "max": [
+          6.9,
+          -1.08,
+          1.58
+        ],
+        "min": [
+          4.74,
+          -2.0,
+          0.0
+        ]
+      },
+      "budget": {
+        "materials": 2,
+        "texture_max_dimension": 384,
+        "triangles": 10000
+      },
+      "bytes": 995632,
+      "donor_kind": "record_console",
+      "fit_mode": "measured-axis-envelope",
+      "fit_scale_xyz": [
+        1.0,
+        0.708674,
+        0.608891
+      ],
+      "images": 3,
+      "materials": 1,
+      "max_image_dimension": 384,
+      "meshes": 1,
+      "prop_id": "desk",
+      "rotation_degrees": 180.0,
+      "sha256": "942b10004f8b545554b694ea957bb05f5461e47dc868f8698b4deff216017c44",
+      "source_file": "record-console-runtime.glb",
+      "target_dimensions_xyz": [
+        2.16,
+        0.92,
+        1.58
+      ],
+      "triangles": 10000
+    },
+    {
+      "authored_uv_preserved": true,
+      "bounds": {
+        "max": [
+          -5.29,
+          -4.15,
+          4.28
+        ],
+        "min": [
+          -7.07,
+          -4.81,
+          0.0
+        ]
+      },
+      "budget": {
+        "materials": 2,
+        "texture_max_dimension": 512,
+        "triangles": 12000
+      },
+      "bytes": 1299252,
+      "donor_kind": "library",
+      "fit_mode": "measured-axis-envelope",
+      "fit_scale_xyz": [
+        1.0,
+        0.702246,
+        0.47816
+      ],
+      "images": 3,
+      "materials": 1,
+      "max_image_dimension": 512,
+      "meshes": 1,
+      "prop_id": "library",
+      "rotation_degrees": 180.0,
+      "sha256": "90a45cadb3feac2e1c2407083395d8a84b808409b5cb40562fd87d704ec99f05",
+      "source_file": "library-shelves-runtime.glb",
+      "target_dimensions_xyz": [
+        1.78,
+        0.66,
+        4.28
+      ],
+      "triangles": 12000
+    },
+    {
+      "authored_uv_preserved": true,
+      "bounds": {
+        "max": [
+          -6.1,
+          -0.36,
+          1.2
+        ],
+        "min": [
+          -7.0,
+          -2.56,
+          0.0
+        ]
+      },
+      "budget": {
+        "materials": 2,
+        "texture_max_dimension": 384,
+        "triangles": 8000
+      },
+      "bytes": 745900,
+      "donor_kind": "reading_nook",
+      "fit_mode": "measured-axis-envelope",
+      "fit_scale_xyz": [
+        0.817806,
+        1.0,
+        1.193089
+      ],
+      "images": 3,
+      "materials": 1,
+      "max_image_dimension": 384,
+      "meshes": 1,
+      "prop_id": "bed",
+      "rotation_degrees": 0.0,
+      "sha256": "5c1fbf2f9b7abe9bff6206fa1eee6134d9f3c9abb49914849ddf126ab090d8c9",
+      "source_file": "reading-nook-runtime.glb",
+      "target_dimensions_xyz": [
+        0.9,
+        2.2,
+        1.2
+      ],
+      "triangles": 7999
+    },
+    {
+      "authored_uv_preserved": true,
+      "bounds": {
+        "max": [
+          7.309,
+          4.16,
+          1.42
+        ],
+        "min": [
+          -7.3,
+          -4.414,
+          0.0
+        ]
+      },
+      "budget": {
+        "materials": 2,
+        "texture_max_dimension": 384,
+        "triangles": 4000
+      },
+      "bytes": 772764,
+      "donor_kind": "decor",
+      "fit_mode": "measured-axis-envelope",
+      "fit_scale_xyz": [
+        1.033442,
+        1.046447,
+        0.983166
+      ],
+      "images": 3,
+      "instance_count": 8,
+      "materials": 1,
+      "max_image_dimension": 384,
+      "meshes": 8,
+      "placements": [
+        {
+          "rotation_degrees": 18.0,
+          "scale": 1.0,
+          "xy": [
+            -6.72,
+            3.58
+          ]
+        },
+        {
+          "rotation_degrees": -32.0,
+          "scale": 1.0,
+          "xy": [
+            -1.55,
+            -3.78
+          ]
+        },
+        {
+          "rotation_degrees": 41.0,
+          "scale": 1.0,
+          "xy": [
+            6.66,
+            2.72
+          ]
+        },
+        {
+          "rotation_degrees": -12.0,
+          "scale": 1.0,
+          "xy": [
+            6.66,
+            -3.74
+          ]
+        },
+        {
+          "rotation_degrees": 67.0,
+          "scale": 0.74,
+          "xy": [
+            -5.08,
+            -3.82
+          ]
+        },
+        {
+          "rotation_degrees": -54.0,
+          "scale": 0.82,
+          "xy": [
+            2.16,
+            -3.88
+          ]
+        },
+        {
+          "rotation_degrees": 25.0,
+          "scale": 0.7,
+          "xy": [
+            5.04,
+            -2.62
+          ]
+        },
+        {
+          "rotation_degrees": -8.0,
+          "scale": 0.72,
+          "xy": [
+            -6.72,
+            0.28
+          ]
+        }
+      ],
+      "prop_id": "decor",
+      "rotation_degrees": 0.0,
+      "sha256": "0db3681b1c4d772355db74bc82b52e99f3519e05399b19c61c2581607e6109ab",
+      "shared_mesh_data": true,
+      "source_file": "potted-plant-runtime.glb",
+      "target_dimensions_xyz": [
+        0.92,
+        0.92,
+        1.42
+      ],
+      "triangles": 32000,
+      "unique_triangles": 4000
+    }
+  ],
+  "hybrid_mode": "full_discrete_assets_v1",
+  "landmarks_world_xz": {
+    "central_table": [
+      0.72,
+      0.48
+    ],
+    "entry": [
+      -5.18,
+      3.35
+    ],
+    "fireplace": [
+      -3.46,
+      -4.5
+    ],
+    "kitchen": [
+      0.16,
+      -4.3
+    ],
+    "library": [
+      -6.18,
+      -4.48
+    ],
+    "note_board": [
+      7.1,
+      0.2
+    ],
+    "reading_nook": [
+      -6.55,
+      -1.46
+    ],
+    "record_nook": [
+      5.82,
+      -1.54
+    ],
+    "sofa": [
+      2.0,
+      0.55
+    ],
+    "window": [
+      4.48,
+      -4.69
+    ]
+  },
+  "materials": 24,
+  "meshes": 44,
+  "objects": 44,
+  "packed_images": 31,
+  "paid_generation_calls": 8,
+  "procedural_replacements_removed": {
+    "central_table": 25,
+    "decor": 64,
+    "fireplace": 91,
+    "kitchen": 46,
+    "library": 42,
+    "reading_nook": 3,
+    "record_console": 26,
+    "sofa": 33
+  },
+  "reference_image": "docs/design/hubble-desktop-alpha0/world-room-concepts-v0/02-friend-room-lantern-lodge.png",
+  "reference_layout_version": "friend_room_lantern_lodge_v1",
+  "runtime_contract": "visual projection only; shared_snack_v0 remains authoritative",
+  "source": "Meshy discrete asset donors plus deterministic local Blender compiler",
+  "triangles": 147029
+}

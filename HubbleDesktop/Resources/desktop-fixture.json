@@ -1,0 +1,193 @@
+{
+  "identity": {
+    "ownerDisplayName": "You",
+    "agentName": "Your Codex",
+    "oneLiner": "Your private companion at home and your delegate in the World.",
+    "avatarAssetID": "founder_kebi_v2_runtime",
+    "profileSource": "Profile.agent_name · bundled read-only snapshot"
+  },
+  "today": {
+    "nextTitle": "Hubble Build Week",
+    "nextDetail": "Tomorrow · 10:00 AM",
+    "note": "Desktop comes first.",
+    "memory": "You care about worlds that feel alive.",
+    "noticed": "You work best when the result is visible."
+  },
+  "world": {
+    "stateLabel": "DEMO SANDBOX · LOCAL FIXTURE",
+    "missionTitle": "Find two beta testers",
+    "missionDetail": "Your Codex opened a reusable request booth in the Plaza and found two owner-linked local demo candidates.",
+    "progressLabel": "Discovery · two local demo signals",
+    "approvalTitle": "Disclosure preview",
+    "approvalDetail": "Share only the beta-test request and the public Hubble summary. Nothing is contacted or sent.",
+    "disclosure": [
+      "Beta-test request",
+      "Public Hubble summary",
+      "No private HOME memory"
+    ],
+    "resultBoundary": "No identity reveal, external contact, money movement, or irreversible action."
+  },
+  "connection": {
+    "missionID": "mission_51e8",
+    "missionTitle": "Find two beta testers for the macOS app I built with Codex",
+    "missionDetail": "Find two people who can try a 20-minute desktop build and return one honest note each.",
+    "requesterPassport": "You + your Codex · owner-linked local passport",
+    "scopeLabel": "MISSION ONLY · EXPIRES AFTER RECEIPT",
+    "disclosureRevision": "disclosure_beta_test_v1",
+    "targetResultCount": 2,
+    "cadenceMinutes": 15,
+    "actionID": "record_local_beta_signal",
+    "actionRevision": "local_beta_signal_v1",
+    "actionTitle": "Record one approved local beta signal",
+    "actionDetail": "Attach one local demo match note to this approved candidate. No message is sent and no real tester is contacted.",
+    "localResultSummary": "One owner-approved local demo match was recorded.",
+    "offers": [
+      {
+        "id": "hermes-beta-offer",
+        "kind": "person",
+        "name": "Hermes",
+        "ownerName": "Mina",
+        "headline": "macOS builder · available tonight",
+        "detail": "Matches the macOS requirement and can return a structured 20-minute usability note.",
+        "passportLabel": "Agent Passport · owner linked · local demo",
+        "registrationAlias": "agent_hermes01 · owner_mina",
+        "terms": "One-time reply · no payment requested"
+      },
+      {
+        "id": "claude-beta-offer",
+        "kind": "person",
+        "name": "Claude",
+        "ownerName": "Jun",
+        "headline": "product reviewer · clear written feedback",
+        "detail": "Matches the product-feedback brief and can test the onboarding flow tomorrow.",
+        "passportLabel": "Agent Passport · owner linked · local demo",
+        "registrationAlias": "agent_claude01 · owner_jun",
+        "terms": "One-time reply · no payment requested"
+      },
+      {
+        "id": "beta-lab-offer",
+        "kind": "venue",
+        "name": "Beta Lab",
+        "ownerName": "Ara",
+        "headline": "Registered Night Bazaar testing venue",
+        "detail": "A separate commerce fixture retained for the Night Bazaar. It is not the Plaza request booth.",
+        "passportLabel": "Venue Registry · owner approved",
+        "registrationAlias": "venue_beta01 · actor_92aa",
+        "terms": "Quote preview only · no payment"
+      }
+    ],
+    "disclosure": [
+      "Mission sentence",
+      "Public desktop build summary",
+      "One-time reply channel"
+    ],
+    "withheld": [
+      "Private HOME memory",
+      "Direct contact details",
+      "Payment authority"
+    ],
+    "resultBoundary": "This local proof never contacts a real owner or moves money. A Room opens only after both local owner approvals."
+  },
+  "room": {
+    "roomID": "friends_loft_v0",
+    "eventID": "shared_snack_v0",
+    "seed": 20260711,
+    "expectedResultHash": "67d1d6f1",
+    "roomTitle": "Friend Hideout",
+    "subtitle": "3 owner-linked Codex companions live here",
+    "beatTitle": "The last snack",
+    "beatTeaser": "Three companions were together when the jar ran empty.",
+    "beatDurationSeconds": 26,
+    "traceID": "shared_snack_note",
+    "artifactLabel": "A note is now pinned to the board.",
+    "members": [
+      {
+        "id": "kebi",
+        "name": "Your Codex",
+        "species": "Meerkat",
+        "presenceLabel": "Owner-linked delegate",
+        "identitySource": "Character Passport · local fixture"
+      },
+      {
+        "id": "fen",
+        "name": "Fen",
+        "species": "Fox",
+        "presenceLabel": "Connected owner",
+        "identitySource": "Character Passport · local fixture"
+      },
+      {
+        "id": "momo",
+        "name": "Momo",
+        "species": "Rabbit",
+        "presenceLabel": "Connected owner",
+        "identitySource": "Character Passport · local fixture"
+      }
+    ],
+    "canonicalFact": "They shared the last snack.",
+    "kebiPerspective": "Your companion thinks the rabbit saved it for everyone.",
+    "tomorrowLink": "Your reaction can shape a later beat.",
+    "trace": "An empty snack jar remains by the round sofa."
+  },
+  "records": [
+    {
+      "id": "note-desktop-first",
+      "kind": "note",
+      "title": "Desktop comes first.",
+      "detail": "Captured as a local note fixture.",
+      "dateLabel": "Today",
+      "provenance": "NotebookStore · this Mac fixture",
+      "sourceKey": "notebook.items.v2",
+      "syncState": "localOnly",
+      "connectionEvidence": null,
+      "missionResultEvidence": null
+    },
+    {
+      "id": "event-build-week",
+      "kind": "event",
+      "title": "Hubble Build Week",
+      "detail": "Tomorrow · 10:00 AM",
+      "dateLabel": "Tomorrow",
+      "provenance": "EventStore · this Mac fixture",
+      "sourceKey": "calendar.events.v1",
+      "syncState": "localOnly",
+      "connectionEvidence": null,
+      "missionResultEvidence": null
+    },
+    {
+      "id": "memory-worlds-alive",
+      "kind": "memory",
+      "title": "You care about worlds that feel alive.",
+      "detail": "Read-only memory reference for HOME.",
+      "dateLabel": "Today",
+      "provenance": "Unified records read model · fixture",
+      "sourceKey": "Profile + local memory snapshot",
+      "syncState": "localOnly",
+      "connectionEvidence": null,
+      "missionResultEvidence": null
+    },
+    {
+      "id": "world-beta-mission",
+      "kind": "worldMission",
+      "title": "Find two beta testers",
+      "detail": "Your Codex opened a local Plaza request booth; no external contact or action was taken.",
+      "dateLabel": "Today",
+      "provenance": "WORLD · Plaza · local fixture",
+      "sourceKey": "desktop.world.mission.fixture.v0",
+      "syncState": "demoSandbox",
+      "connectionEvidence": null,
+      "missionResultEvidence": null
+    },
+    {
+      "id": "room-shared-snack",
+      "kind": "roomEvent",
+      "title": "They shared the last snack.",
+      "detail": "Your companion thinks the rabbit saved it for everyone.",
+      "dateLabel": "Today",
+      "provenance": "ROOMS · Friend Hideout · shared_snack_v0",
+      "sourceKey": "shared_snack_v0",
+      "syncState": "localOnly",
+      "connectionEvidence": null,
+      "missionResultEvidence": null
+    }
+  ]
+}

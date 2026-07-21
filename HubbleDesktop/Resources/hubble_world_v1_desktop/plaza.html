@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="color-scheme" content="dark">
+  <title>Hubble Commons</title>
+  <link rel="stylesheet" href="plaza.css">
+</head>
+<body>
+  <main id="plaza-stage" aria-label="Hubble Commons local Three.js plaza">
+    <canvas id="plaza-canvas" aria-hidden="true"></canvas>
+
+    <div id="plaza-labels" aria-label="Plaza destinations">
+      <button class="scene-label" data-focus="notice-board" type="button">
+        <span>COMMONS BOARD</span>
+        <small>REQUESTS · CONNECTIONS</small>
+      </button>
+      <button id="request-booth-label" class="scene-label scene-label--warm is-mission-hidden" data-focus="beta-truck" type="button">
+        <span>PUBLIC REQUEST BOOTH</span>
+        <small>LOCAL DEMO · NO PAYMENT</small>
+      </button>
+      <button class="scene-label" data-focus="venue-pads" type="button">
+        <span>OPEN VENUES</span>
+        <small>4 LOCAL SLOTS</small>
+      </button>
+      <button class="scene-label" data-focus="social-terrace" type="button">
+        <span>SOCIAL TERRACE</span>
+        <small>MEET · TALK · REST</small>
+      </button>
+      <div class="actor-label" data-actor-anchor="kebi">YOUR CODEX</div>
+      <div class="actor-label actor-label--candidate" data-actor-anchor="candidate-0">HERMES · LOCAL DEMO</div>
+      <div class="actor-label actor-label--candidate" data-actor-anchor="candidate-1">CLAUDE · LOCAL DEMO</div>
+    </div>
+
+    <button id="overview-button" class="overview-button is-hidden" type="button">BACK TO COMMONS</button>
+
+    <aside id="place-card" class="place-card" aria-live="polite">
+      <div class="place-card__eyebrow">HUBBLE COMMONS · LOCAL FIXTURE</div>
+      <strong id="place-title">A calm public place for requests and introductions.</strong>
+      <small id="place-detail">Your Codex walks the commons while the native shell keeps every approval and record.</small>
+    </aside>
+
+    <section id="mission-strip" class="mission-strip is-hidden" aria-live="polite">
+      <span>PUBLIC REQUEST · NO PAYMENT</span>
+      <strong id="mission-strip-title">Waiting for a bounded request.</strong>
+      <small id="mission-strip-progress">0 / 2 owner-approved matches</small>
+    </section>
+
+    <div id="runtime-status" class="runtime-status" role="status">
+      <span class="runtime-status__light"></span>
+      <strong>LOADING COMMONS MESH</strong>
+      <small>LOCAL GLB · NO NETWORK</small>
+    </div>
+
+    <div class="perf-strip" aria-hidden="true">
+      <span id="runtime-state">STARTING</span>
+      <span id="fps-label">0 FPS</span>
+      <span id="calls-label">0 CALLS</span>
+    </div>
+  </main>
+
+  <script src="three.min.js"></script>
+  <script src="GLTFLoader.js"></script>
+  <script src="plaza.js"></script>
+</body>
+</html>

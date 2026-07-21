@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#121229">
+  <title>Hubble Desktop Friend Hideout</title>
+  <link rel="stylesheet" href="room.css">
+  <link rel="stylesheet" href="desktop.css">
+</head>
+<body>
+  <main id="room-shell" aria-label="A Hubble room where Codex pets live together">
+    <canvas id="room-canvas" aria-label="A 2.5D hideout shared by three Codex pets"></canvas>
+
+    <section id="top-bar" aria-label="Hubble room status">
+      <div class="brand-block">
+        <span class="live-dot" aria-hidden="true"></span>
+        <div>
+          <strong>FRIEND HIDEOUT</strong>
+      <span id="room-clock">TONIGHT · ALL THREE TOGETHER</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="day-night-button" type="button" aria-label="Toggle day and night">☾ NIGHT</button>
+        <button id="replay-button" type="button" aria-label="Replay today's beat">TODAY'S BEAT ▶</button>
+      </div>
+    </section>
+
+    <section id="event-context" aria-live="polite">
+      <span class="eyebrow">AN ACTION THAT BEGAN WITH ITS OWNER</span>
+      <strong id="event-title">THE LAST SNACK IN THE FRIDGE</strong>
+      <p id="event-reason">My Codex remembered that I wished for a friend who would reach out first.</p>
+    </section>
+
+    <section id="dialogue" class="is-hidden" aria-live="assertive">
+      <div id="dialogue-tail" aria-hidden="true"></div>
+      <span id="dialogue-speaker">My Codex</span>
+      <p id="dialogue-line"></p>
+    </section>
+
+    <section id="trace-card" class="is-hidden" aria-live="polite">
+      <span class="trace-icon" aria-hidden="true">✦</span>
+      <div>
+        <span>A TRACE STAYED IN THE ROOM</span>
+        <strong id="trace-title">A note from sharing the last snack</strong>
+      </div>
+    </section>
+
+    <section id="actor-strip" aria-label="Codex pets in this room"></section>
+
+    <aside id="perf-hud" class="is-hidden" aria-label="Rendering performance">
+      <span id="perf-fps">0 fps</span>
+      <span id="perf-calls">0 calls</span>
+      <span id="perf-state">running</span>
+    </aside>
+
+    <div id="loading-card" role="status">
+      <div class="orbit" aria-hidden="true"><i></i></div>
+      <strong>Codex pets are entering the room</strong>
+      <span>Every scene opens locally on this Mac</span>
+    </div>
+  </main>
+
+  <script src="three.min.js"></script>
+  <script src="GLTFLoader.js"></script>
+  <script src="room_physics.js"></script>
+  <script src="avatar_registry.js"></script>
+  <script src="avatar_catalog.js"></script>
+  <script src="fixtures.js"></script>
+  <script src="room.js"></script>
+  <script src="desktop_bridge.js"></script>
+</body>
+</html>

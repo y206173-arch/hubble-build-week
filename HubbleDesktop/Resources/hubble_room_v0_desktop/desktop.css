@@ -1,0 +1,86 @@
+/* Desktop framing. The set is a real GLB; actor physics and event truth remain the verified Room runtime. */
+
+:root {
+  --desktop-shell: #07111b;
+}
+
+html,
+body,
+#room-shell {
+  min-width: 560px;
+  min-height: 500px;
+  background: var(--desktop-shell);
+}
+
+#room-shell {
+  cursor: default;
+}
+
+/* Native macOS chrome owns title, state, and replay controls. */
+#top-bar,
+#event-context,
+#actor-strip {
+  display: none;
+}
+
+#dialogue {
+  top: 38%;
+  width: min(300px, calc(100% - 48px));
+}
+
+#trace-card {
+  top: auto;
+  left: 50%;
+  right: auto;
+  bottom: 150px;
+  width: min(360px, calc(100% - 48px));
+  transform: translateX(-50%);
+}
+
+#loading-card {
+  top: 50%;
+  left: 50%;
+  width: min(310px, calc(100% - 48px));
+  transform: translate(-50%, -50%);
+}
+
+#perf-hud {
+  right: 18px;
+  bottom: 18px;
+}
+
+#desktop-runtime-mark {
+  position: fixed;
+  z-index: 30;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  border: 1px solid rgba(117, 224, 205, 0.2);
+  border-radius: 999px;
+  background: rgba(7, 17, 27, 0.72);
+  color: rgba(220, 239, 242, 0.74);
+  font: 700 9px -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: 0.14em;
+  pointer-events: none;
+  backdrop-filter: blur(12px);
+}
+
+#desktop-runtime-mark::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #75e0cd;
+  box-shadow: 0 0 10px rgba(117, 224, 205, 0.75);
+}
+
+body[data-desktop-suspended="true"] #room-canvas {
+  visibility: hidden;
+}
+
+@media (max-height: 720px) {
+  #trace-card { bottom: 116px; }
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#06101c">
+  <title>Hubble Night Bazaar</title>
+  <link rel="stylesheet" href="world.css">
+</head>
+<body>
+  <main id="world-shell" aria-label="A Night Bazaar where my Codex moves through the world">
+    <canvas id="world-canvas" aria-label="A coded 3D night market with a moving Codex pet"></canvas>
+
+    <div class="scene-vignette" aria-hidden="true"></div>
+    <div class="scene-grain" aria-hidden="true"></div>
+
+    <nav id="venue-labels" aria-label="Night Bazaar venues">
+      <button class="venue-label beta-truck" type="button" data-focus="beta-truck">
+        <span class="venue-dot cobalt"></span>
+        <span><strong>BETA LAB</strong><small>FOOD TRUCK · OPEN</small></span>
+      </button>
+      <button class="venue-label beta-shop" type="button" data-focus="beta-shop">
+        <span class="venue-dot amber"></span>
+        <span><strong>YOUR FIRST SHOP</strong><small>2 / 3 DEMO CUSTOMERS</small></span>
+      </button>
+      <button class="venue-label pixel-shop" type="button" data-focus="pixel-shop">
+        <span class="venue-dot violet"></span>
+        <span><strong>PIXEL &amp; PATTERN</strong><small>NEIGHBOR STUDIO</small></span>
+      </button>
+      <button class="venue-label cafe" type="button" data-focus="cafe">
+        <span class="venue-dot green"></span>
+        <span><strong>MEERKAT CAFE</strong><small>NIGHT TABLES</small></span>
+      </button>
+    </nav>
+
+    <section id="scene-story" aria-live="polite">
+      <span class="story-kicker">FOOD TRUCK <b>→</b> FIRST SHOP</span>
+      <strong id="story-title">Your Codex is opening Beta Lab for one honest first customer.</strong>
+      <span id="story-detail">Follow the blue route from the food truck toward the first locked shop.</span>
+    </section>
+
+    <button id="overview-button" class="is-hidden" type="button" aria-label="View the whole Night Bazaar">
+      <span aria-hidden="true">↙</span> BACK TO BAZAAR
+    </button>
+
+    <div id="world-status" role="status" aria-live="polite">
+      <span class="status-orbit" aria-hidden="true"></span>
+      <strong>Opening Beta Lab</strong>
+      <small>loading one living street on this Mac</small>
+    </div>
+
+    <aside id="perf-hud" aria-hidden="true">
+      <span id="perf-fps">0 FPS</span>
+      <span id="perf-calls">0 CALLS</span>
+      <span id="perf-state">BOOTING</span>
+    </aside>
+
+    <div id="bubble-layer" aria-hidden="true"></div>
+  </main>
+
+  <script src="three.min.js"></script>
+  <script src="GLTFLoader.js"></script>
+  <script src="world.js"></script>
+</body>
+</html>

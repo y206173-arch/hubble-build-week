@@ -1,0 +1,47 @@
+{
+  "bytes": {
+    "foliage-albedo.jpg": 205317,
+    "foliage-normal.png": 748814,
+    "foliage-orm.png": 78859,
+    "lawn-albedo.jpg": 182659,
+    "lawn-normal.png": 749925,
+    "lawn-orm.png": 65077,
+    "limestone-albedo.jpg": 47130,
+    "limestone-normal.png": 471835,
+    "limestone-orm.png": 38402,
+    "water-albedo.jpg": 55504,
+    "water-normal-a.png": 368847,
+    "water-normal-b.png": 166286,
+    "water-orm.png": 38030
+  },
+  "encoding": "albedo sRGB; normal and ORM linear",
+  "orm_channels": {
+    "b": "metalness",
+    "g": "roughness",
+    "r": "ambient occlusion"
+  },
+  "sets": {
+    "foliage": {
+      "albedo": "foliage-albedo.jpg",
+      "normal": "foliage-normal.png",
+      "orm": "foliage-orm.png"
+    },
+    "lawn": {
+      "albedo": "lawn-albedo.jpg",
+      "normal": "lawn-normal.png",
+      "orm": "lawn-orm.png"
+    },
+    "limestone": {
+      "albedo": "limestone-albedo.jpg",
+      "normal": "limestone-normal.png",
+      "orm": "limestone-orm.png"
+    },
+    "water": {
+      "albedo": "water-albedo.jpg",
+      "normal_a": "water-normal-a.png",
+      "normal_b": "water-normal-b.png",
+      "orm": "water-orm.png"
+    }
+  },
+  "size": 512
+}

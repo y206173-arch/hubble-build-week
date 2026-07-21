@@ -1,0 +1,258 @@
+{
+  "anchors": {
+    "beta-truck": [
+      7.8,
+      -3.6
+    ],
+    "kebi-route": [
+      0.0,
+      -8.6
+    ],
+    "notice-board": [
+      -1.2,
+      8.2
+    ],
+    "social-terrace": [
+      -9.2,
+      5.0
+    ],
+    "venue-pads": [
+      10.4,
+      4.8
+    ]
+  },
+  "asset_id": "hubble_commons_mesh_v1",
+  "authored_roles": [
+    "beta-truck-pad",
+    "canopy-tree",
+    "central-lawn",
+    "front-canal",
+    "keyframe-prop",
+    "landscape-rock",
+    "lawn-edge",
+    "park-landmass",
+    "planting",
+    "pond-curb",
+    "pond-lily",
+    "pond-reed",
+    "pond-water",
+    "promenade",
+    "social-terrace",
+    "social-terrace-detail",
+    "venue-pad"
+  ],
+  "blend": "/Users/kebi/H.W cl/hello-world/HubbleDesktop/Tools/plaza_mesh_v1/hubble_commons_mesh_v1.blend",
+  "camera_contract": {
+    "preview": {
+      "location": [
+        9.0,
+        -30.0,
+        27.0
+      ],
+      "ortho_scale": 29.0,
+      "projection": "orthographic",
+      "resolution": [
+        1586,
+        992
+      ],
+      "target": [
+        -0.2,
+        0.7,
+        0.25
+      ]
+    },
+    "runtime": {
+      "offset_xyz": [
+        8.8,
+        25.2,
+        29.0
+      ],
+      "projection": "orthographic",
+      "target_xyz": [
+        -0.2,
+        0.5,
+        0.35
+      ],
+      "view_height": 27.6
+    }
+  },
+  "canal_bounds_authoring_xy": [
+    -21.0,
+    21.0,
+    -16.5,
+    -9.9
+  ],
+  "glb": "/Users/kebi/H.W cl/hello-world/HubbleDesktop/Resources/hubble_world_v1_desktop/assets/hubble_commons_mesh_v1.glb",
+  "glb_bytes": 17544968,
+  "landmass_bounds_authoring_xy": [
+    -19.5,
+    19.5,
+    -9.8,
+    14.2
+  ],
+  "mesh_donors": {
+    "bridge": "bridge-runtime.glb",
+    "commons_board": "commons-board-runtime.glb",
+    "garden_cluster": "garden-cluster-runtime.glb",
+    "pavilion": "pavilion-runtime.glb"
+  },
+  "mesh_objects": 256,
+  "plan_file": "hubble_commons_plan_v1.json",
+  "plan_version": "hubble_commons_plan_v1",
+  "preview": "/Users/kebi/H.W cl/hello-world/docs/design/hubble-desktop-alpha0/plaza-mesh-v1/hubble-commons-mesh-v1-blender.png",
+  "reference": "docs/design/hubble-desktop-alpha0/world-room-concepts-v0/01-hubble-commons-plaza.png",
+  "reference_layout": {
+    "arrival_bridge": [
+      0.0,
+      -12.1
+    ],
+    "authoring_axis": "blender_xy_z_up",
+    "beta_truck": [
+      7.8,
+      -3.6
+    ],
+    "central_lawn": {
+      "center": [
+        -0.8,
+        0.6
+      ],
+      "radii": [
+        12.6,
+        7.6
+      ]
+    },
+    "commons_board": [
+      -1.2,
+      8.2
+    ],
+    "front_canal_bounds": [
+      -21.0,
+      21.0,
+      -16.5,
+      -9.9
+    ],
+    "park_landmass_bounds": [
+      -19.5,
+      19.5,
+      -9.8,
+      14.2
+    ],
+    "pavilion_centers": [
+      [
+        -11.8,
+        11.4
+      ],
+      [
+        -4.0,
+        11.7
+      ],
+      [
+        4.1,
+        11.7
+      ],
+      [
+        12.0,
+        11.4
+      ]
+    ],
+    "pond": {
+      "center": [
+        -3.8,
+        0.5
+      ],
+      "radii": [
+        5.5,
+        2.55
+      ]
+    },
+    "preview_camera": {
+      "location": [
+        9.0,
+        -30.0,
+        27.0
+      ],
+      "ortho_scale": 29.0,
+      "projection": "orthographic",
+      "resolution": [
+        1586,
+        992
+      ],
+      "target": [
+        -0.2,
+        0.7,
+        0.25
+      ]
+    },
+    "runtime_camera": {
+      "offset_xyz": [
+        8.8,
+        25.2,
+        29.0
+      ],
+      "projection": "orthographic",
+      "target_xyz": [
+        -0.2,
+        0.5,
+        0.35
+      ],
+      "view_height": 27.6
+    },
+    "social_terrace": [
+      -9.2,
+      5.0
+    ],
+    "venue_pads": [
+      [
+        4.8,
+        8.2,
+        -0.03
+      ],
+      [
+        9.8,
+        7.2,
+        -0.1
+      ],
+      [
+        13.0,
+        4.1,
+        -0.19
+      ],
+      [
+        13.8,
+        -0.4,
+        -0.27
+      ]
+    ],
+    "version": "hubble_commons_reference_lock_v2"
+  },
+  "reference_layout_version": "hubble_commons_reference_lock_v2",
+  "reference_source_aspect": 1.5987903225806452,
+  "root": "HubbleCommonsMeshV1",
+  "separate_runtime_actors": [
+    "beta_lab_food_truck_v0.glb",
+    "founder_kebi_v2_runtime.png"
+  ],
+  "triangles": 952780,
+  "world_anchor_map_authoring_xy": {
+    "beta-truck": [
+      7.8,
+      -3.6
+    ],
+    "kebi-route": [
+      0.0,
+      -8.6
+    ],
+    "notice-board": [
+      -1.2,
+      8.2
+    ],
+    "social-terrace": [
+      -9.2,
+      5.0
+    ],
+    "venue-pads": [
+      10.4,
+      4.8
+    ]
+  }
+}
